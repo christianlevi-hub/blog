@@ -1,0 +1,25 @@
+img{
+    width: 450px;
+    border-radius: 20px;
+    width: 450px;
+    border-radius: 20px; 
+
+    width: 450px;
+    border-radius: 20px;
+
+    width: 450px;
+    border-radius: 20px;
+
+    width: 450px;
+    border-radius: 20px;
+}
+    body{ 
+background: linear-gradient(to right, #5b6bff, #121fd1);
+}
+        button{ 
+border-radius: 20px;
+width: 200px;
+            color: #eff5f5;
+            background-color: rgb(0, 38, 255);
+        }
+        
